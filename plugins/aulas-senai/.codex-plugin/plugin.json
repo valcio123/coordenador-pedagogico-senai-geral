@@ -1,0 +1,41 @@
+{
+  "name": "aulas-senai",
+  "version": "1.0.0",
+  "description": "Planeje aulas de qualquer curso do SENAI a partir da FO da turma. Recupere planos, conecte unidades curriculares e revise apresentações com 260 perguntas. Projeto independente para instrutores.",
+  "author": {
+    "name": "valcio123",
+    "url": "https://github.com/valcio123"
+  },
+  "homepage": "https://github.com/valcio123/coordenador-pedagogico-senai-geral",
+  "repository": "https://github.com/valcio123/coordenador-pedagogico-senai-geral",
+  "keywords": [
+    "educação",
+    "planejamento",
+    "aulas",
+    "didática",
+    "SENAI",
+    "FO",
+    "Slidev",
+    "PowerPoint"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Coordenador SENAI - Geral",
+    "shortDescription": "Da FO ao plano de aula",
+    "longDescription": "Planeje aulas de qualquer curso do SENAI a partir da FO da turma. Recupere planos, conecte unidades curriculares e revise apresentações com 260 perguntas. Projeto independente para instrutores. Peça um plano, uma atividade, uma recuperação ou slides. A skill orienta a escolha entre Slidev e PowerPoint, separa planejamento de aprendizagem demonstrada e organiza a revisão por cena. Para conservar anexos no seu computador, use o auxiliar SQLite com Python 3.9 ou superior em ambiente local autorizado. Sem essa opção, salve a ficha portátil. A geração e o teste de arquivos dependem dos recursos disponíveis. Sem vínculo oficial com a instituição.",
+    "developerName": "valcio123",
+    "category": "Productivity",
+    "capabilities": [],
+    "websiteURL": "https://github.com/valcio123/coordenador-pedagogico-senai-geral",
+    "supportURL": "https://github.com/valcio123/coordenador-pedagogico-senai-geral/issues",
+    "privacyPolicyURL": "https://github.com/valcio123/coordenador-pedagogico-senai-geral/blob/main/PRIVACIDADE.md",
+    "defaultPrompt": [
+      "Ajude-me a planejar minha primeira aula a partir da FO.",
+      "Quero ligar duas aulas da mesma turma. Que registros preciso conferir?",
+      "Revise a apresentação com as 260 perguntas e indique as pendências."
+    ],
+    "brandColor": "#164E55",
+    "composerIcon": "./assets/icone.png",
+    "logo": "./assets/icone.png"
+  }
+}

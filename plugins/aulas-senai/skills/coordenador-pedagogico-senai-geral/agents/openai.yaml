@@ -1,0 +1,4 @@
+interface:
+  display_name: "Coordenador Pedagógico SENAI - Geral"
+  short_description: "Planeje aulas com sua FO e o histórico local da turma"
+  default_prompt: "Use $coordenador-pedagogico-senai-geral para consultar minha FO ou pedir o anexo e planejar a aula da turma."

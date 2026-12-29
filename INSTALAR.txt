@@ -1,0 +1,9 @@
+Instale ou adapte a skill “Coordenador Pedagógico SENAI - Geral” usando o arquivo anexo. Se não houver anexo e você tiver acesso ao GitHub, use https://github.com/valcio123/coordenador-pedagogico-senai-geral e leia a pasta plugins/aulas-senai/skills/coordenador-pedagogico-senai-geral inteira. Confira o SKILL.md, as referências, a ficha e os auxiliares antes de usar. Não execute arquivos do pacote sem verificar o que fazem.
+
+Se puder instalar uma skill, siga o formato nativo desta plataforma e preserve as dependências. Se não puder, aplique as instruções nesta conversa ou gere um pacote compatível para eu importar. Explique o que foi realmente instalado, o que depende de mim e o que vale apenas para este chat. Não substitua uma instalação ou base existente sem me avisar.
+
+Conserve as 260 perguntas em ordem, a matriz de nove critérios, a recuperação da aprendizagem e a continuidade entre aulas e UCs. Consulte a FO da turma antes de pedir o anexo. Se o pedido estiver confuso, explique o que precisa, mostre um pedido ideal já preenchido com os dados disponíveis e pergunte só o que falta. Antes de criar slides, pergunte se prefiro Slidev ou PowerPoint e explique a vantagem do Slidev nas animações.
+
+Com minha autorização e acesso ao meu computador, use SQLite local. Em ambiente remoto ou sem Python, use a ficha portátil e me entregue o texto atualizado para eu guardar. Não envie dados a terceiros nem diga que salvou no meu computador se isso não aconteceu.
+
+Teste a configuração com o pedido fictício “Quero uma aula animada para sexta”. Mostre sua primeira resposta sem criar arquivos de aula nem gravar dados do teste.

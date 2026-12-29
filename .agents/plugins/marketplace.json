@@ -1,0 +1,20 @@
+{
+  "name": "ensino-profissional",
+  "interface": {
+    "displayName": "Ensino profissional"
+  },
+  "plugins": [
+    {
+      "name": "aulas-senai",
+      "source": {
+        "source": "local",
+        "path": "./plugins/aulas-senai"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}
