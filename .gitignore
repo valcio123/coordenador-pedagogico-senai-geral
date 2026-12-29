@@ -1,0 +1,22 @@
+# Dados privados de instrutores e turmas
+.senai-geral/
+Ensino-local/
+*.db
+*.db-*
+*.sqlite
+*.sqlite-*
+*.sqlite3
+*.sqlite3-*
+*.pdf
+*.doc
+*.docx
+*.xlsx
+*.pptx
+*.odt
+*.ods
+*.csv
+!downloads/260-perguntas.csv
+__pycache__/
+*.pyc
+.env
+.env.*
